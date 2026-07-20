@@ -24,7 +24,7 @@ git checkout development
 npm install
 # Create .env file
 PORT=4000
-MONGO_URI=mongodb://localhost:27017/booking_db
+MONGO_URI=mongodb://127.0.0.1:27017/session-booking-db
 
 # Run project
 npm run winWatch
